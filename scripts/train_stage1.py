@@ -3,5 +3,5 @@ from _delegate import run_entry
 
 run_entry(
     "stage6_6_m2_backbones/runner/run_dino_lofo.py",
-    "Train strict-LOFO change-sensitive visual pre-adaptation.",
+    "Train strict-LOFO Change-Sensitive Partial Adaptation.",
 )

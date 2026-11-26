@@ -1,10 +1,12 @@
 # Incremental Stage-2 Ablation
 
-LEVIR-MCI results under the geometry-quality LOFO protocol. The first four
-rows use the same Stage-1 change-sensitive initialization. The final
+LEVIR-MCI results under the geometry-quality LOFO protocol. All rows except
+`Full w/o L_chg` use the same Stage-1 change-sensitive initialization. The
 `Full w/o L_chg` row independently retrains Stage 1 with only
-`lambda_change: 1.0 -> 0.0`; `L_patch` and every other Stage-1/Stage-2 setting
-remain enabled. Values are B4/R-L/CIDEr and match the current manuscript.
+`lambda_change: 1.0 -> 0.0`; $L_{\rm det}$ and every other Stage-1/Stage-2
+setting remain enabled. The paper notation $L_{\rm det}$ is implemented by the
+historical configuration key `lambda_patch_cls`. Values are B4/R-L/CIDEr and
+match the current manuscript.
 
 | Model | Clean B4/R-L/CIDEr | Unseen B4/R-L/CIDEr |
 |---|---:|---:|
