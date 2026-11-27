@@ -25,6 +25,12 @@ method has two training stages:
 Inference uses only the student encoder, relation memory, and caption decoder;
 it requires no teacher, mask, clean reference, or degradation label.
 
+![Partial-RelKD framework](docs/partial_relkd_overview.png)
+
+The framework uses training-only change masks in Stage 1. Stage 2 clones the
+clean captioner into a frozen teacher and a shared trainable student; inference
+retains only the student path.
+
 ## What is included
 
 ```text
